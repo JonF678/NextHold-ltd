@@ -3,10 +3,10 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle2, Shield, Leaf, Wrench, BarChart3, Clock, Users, Phone } from "lucide-react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import heroImg from "@assets/generated_images/modern_commercial_building_exterior_in_accra,_ghana.png";
-import cleaningImg from "@assets/generated_images/commercial_cleaning_team_in_office_lobby.png";
-import hvacImg from "@assets/generated_images/hvac_technician_inspecting_equipment.png";
-import securityImg from "@assets/generated_images/corporate_security_guard_in_lobby.png";
+import heroImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_08_42_PM_1766693336065.png";
+import cleaningImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_10_37_PM_1766693482933.png";
+import hvacImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_14_57_PM_1766693717475.png";
+import securityImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_20_09_PM_1766694021620.png";
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
@@ -61,15 +61,15 @@ export default function Home() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-4 mt-8">
                   <div className="aspect-[4/5] bg-slate-100 overflow-hidden relative group">
-                    <img src={heroImg} alt="Modern Building" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                    <img src={heroImg} alt="Our Team" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                   <div className="aspect-square bg-slate-100 overflow-hidden relative group">
-                    <img src={hvacImg} alt="Technician" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                    <img src={hvacImg} alt="HVAC Maintenance" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                 </div>
                 <div className="space-y-4">
                   <div className="aspect-square bg-slate-100 overflow-hidden relative group">
-                    <img src={cleaningImg} alt="Cleaning" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                    <img src={cleaningImg} alt="Cleaning Services" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                   <div className="aspect-[4/5] bg-primary relative p-6 flex flex-col justify-between text-white overflow-hidden">
                     <div className="absolute top-0 right-0 p-4 opacity-20">
@@ -179,8 +179,48 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Security Focus Section */}
+      <section className="py-20 bg-slate-50 overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div {...fadeIn}>
+              <h2 className="text-3xl md:text-4xl font-serif mb-6 leading-tight">
+                Safety and Security <br/><span className="text-primary">Without Compromise</span>
+              </h2>
+              <p className="text-muted-foreground text-lg mb-8">
+                Our manned guarding and electronic security solutions provide peace of mind for residential estates and corporate facilities across Accra.
+              </p>
+              <ul className="space-y-4 mb-8">
+                {[
+                  "Professional Manned Guarding",
+                  "24/7 Access Control Monitoring",
+                  "Integrated Emergency Response",
+                  "Patrol Management Systems"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-primary" />
+                    <span className="font-medium">{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link href="/services">
+                <Button className="rounded-none px-8">View Security Solutions</Button>
+              </Link>
+            </motion.div>
+            <motion.div 
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="relative aspect-video bg-slate-200 overflow-hidden"
+            >
+              <img src={securityImg} alt="Security Services" className="w-full h-full object-cover" />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       {/* How We Work / Pillars */}
-      <section className="py-20 bg-slate-50">
+      <section className="py-20 bg-background">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col lg:flex-row gap-16 items-start">
             <div className="lg:w-1/3 sticky top-24">

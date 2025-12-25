@@ -1,7 +1,7 @@
 import { Layout } from "@/components/layout/Layout";
 import { Check } from "lucide-react";
-import teamImg from "@assets/generated_images/corporate_security_guard_in_lobby.png"; 
-import landscapeImg from "@assets/generated_images/well_maintained_corporate_landscaping.png";
+import teamImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_08_42_PM_1766693336065.png"; 
+import securityImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_20_09_PM_1766694021620.png";
 
 export default function About() {
   return (
@@ -36,8 +36,8 @@ export default function About() {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] bg-slate-200">
-                <img src={landscapeImg} alt="Serene environment" className="w-full h-full object-cover" />
+              <div className="aspect-[4/3] bg-slate-200 overflow-hidden">
+                <img src={securityImg} alt="Security Services" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-8 -left-8 bg-white p-8 shadow-xl max-w-xs border border-border hidden md:block">
                 <p className="font-serif italic text-lg text-slate-600">
