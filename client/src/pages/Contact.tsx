@@ -75,11 +75,12 @@ export default function Contact() {
             <Card className="p-6 bg-slate-900 text-slate-300 border-none">
               <h3 className="text-white font-serif text-xl mb-2">Emergency Service?</h3>
               <p className="mb-4 text-sm">Existing clients with SLAs can reach our 24/7 command center.</p>
-              <a href="tel:+233248526794" className="block w-full">
-                <Button variant="outline" className="w-full border-slate-600 text-white hover:bg-slate-800 hover:text-white">
-                  Call Emergency Line
-                </Button>
-              </a>
+              <div className="p-4 border border-slate-700 bg-slate-800 text-center">
+                <p className="text-xs uppercase tracking-widest text-teal-500 font-bold mb-1">Emergency Line</p>
+                <a href="tel:+233248526794" className="text-2xl font-bold text-white hover:text-teal-400 transition-colors">
+                  +233 (0)248 526 794
+                </a>
+              </div>
             </Card>
           </div>
 
