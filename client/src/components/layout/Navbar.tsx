@@ -30,13 +30,13 @@ export function Navbar() {
     <header
       className={cn(
         "fixed top-0 w-full z-50 transition-all duration-300 border-b border-transparent",
-        scrolled ? "bg-white/90 backdrop-blur-md border-border/40 py-3 shadow-sm" : "bg-transparent py-5"
+        scrolled ? "bg-white/95 backdrop-blur-md border-border/40 py-2 shadow-sm" : "bg-transparent py-6"
       )}
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2">
-            <img src={logoImg} alt="NEXHOLD Facilities" className="h-16 md:h-24 lg:h-28 w-auto transition-all duration-300" />
+            <img src={logoImg} alt="NEXHOLD Facilities" className="h-24 md:h-32 lg:h-40 w-auto transition-all duration-300 drop-shadow-sm" />
           </a>
         </Link>
 
@@ -46,7 +46,7 @@ export function Navbar() {
             <Link key={link.href} href={link.href}>
               <a
                 className={cn(
-                  "text-sm font-medium transition-colors hover:text-primary relative group",
+                  "text-sm font-semibold transition-colors hover:text-primary relative group",
                   location === link.href ? "text-primary" : "text-muted-foreground"
                 )}
               >
@@ -60,13 +60,13 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
-          <a href="tel:+233248526794" className="text-sm font-medium text-foreground flex items-center gap-2 hover:text-primary transition-colors">
+        <div className="hidden md:flex items-center gap-6">
+          <a href="tel:+233248526794" className="text-sm font-bold text-foreground flex items-center gap-2 hover:text-primary transition-colors">
             <Phone className="w-4 h-4" />
             +233 (0)248 526 794
           </a>
           <Link href="/contact">
-            <Button size="sm" className="rounded-none bg-primary hover:bg-primary/90">
+            <Button size="lg" className="rounded-none bg-primary hover:bg-primary/90 font-bold px-8">
               Request Service <ArrowRight className="ml-2 w-4 h-4" />
             </Button>
           </Link>

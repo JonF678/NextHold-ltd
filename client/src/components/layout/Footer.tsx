@@ -14,7 +14,7 @@ export function Footer() {
           <div className="space-y-6">
             <Link href="/">
               <a className="block">
-                <img src={logoImg} alt="NEXHOLD Facilities" className="h-24 md:h-32 w-auto brightness-0 invert transition-all duration-300" />
+                <img src={logoImg} alt="NEXHOLD Facilities" className="h-32 md:h-48 w-auto brightness-0 invert transition-all duration-300" />
               </a>
             </Link>
             <p className="text-slate-400 leading-relaxed max-w-xs">
@@ -23,7 +23,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-6 text-white">Services</h3>
+            <h3 className="font-serif text-lg font-semibold mb-6 text-white border-b border-teal-500/30 pb-2 inline-block">Services</h3>
             <ul className="space-y-4 text-slate-400">
               <li><Link href="/services"><a className="hover:text-teal-400 transition-colors">Building Maintenance</a></Link></li>
               <li><Link href="/services"><a className="hover:text-teal-400 transition-colors">Janitorial Services</a></Link></li>
@@ -34,7 +34,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-6 text-white">Company</h3>
+            <h3 className="font-serif text-lg font-semibold mb-6 text-white border-b border-teal-500/30 pb-2 inline-block">Company</h3>
             <ul className="space-y-4 text-slate-400">
               <li><Link href="/about"><a className="hover:text-teal-400 transition-colors">About Us</a></Link></li>
               <li><Link href="/clients"><a className="hover:text-teal-400 transition-colors">Industries</a></Link></li>
@@ -44,7 +44,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-6 text-white">Contact</h3>
+            <h3 className="font-serif text-lg font-semibold mb-6 text-white border-b border-teal-500/30 pb-2 inline-block">Contact</h3>
             <ul className="space-y-4 text-slate-400">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-teal-500 shrink-0 mt-1" />
