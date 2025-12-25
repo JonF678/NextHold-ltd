@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Phone, Mail, MapPin, Linkedin, Facebook, Twitter, ArrowUp } from "lucide-react";
-import logoImg from "@assets/generated_images/ChatGPT_Image_Dec_25,_2025,_07_50_55_PM_1766692265388.png";
+import logoImg from "@assets/ChatGPT_Image_Dec_25,_2025,_07_50_55_PM_1766692265388.png";
 
 export function Footer() {
   const scrollToTop = () => {

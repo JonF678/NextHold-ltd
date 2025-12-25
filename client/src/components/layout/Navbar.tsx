@@ -3,7 +3,7 @@ import { Menu, X, Phone, ArrowRight } from "lucide-react";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import logoImg from "@assets/generated_images/ChatGPT_Image_Dec_25,_2025,_07_50_55_PM_1766692265388.png";
+import logoImg from "@assets/ChatGPT_Image_Dec_25,_2025,_07_50_55_PM_1766692265388.png";
 
 export function Navbar() {
   const [location] = useLocation();
