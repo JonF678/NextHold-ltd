@@ -41,7 +41,7 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <Link href="/contact">
                   <Button size="lg" className="rounded-none h-14 px-8 text-base bg-foreground text-background hover:bg-primary hover:text-white transition-colors">
-                    Request Site Visit
+                    Get a Quote
                   </Button>
                 </Link>
                 <Link href="/services">
@@ -233,7 +233,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6 text-center max-w-4xl">
           <h2 className="text-3xl md:text-5xl font-serif mb-6">Ready to elevate your facility management?</h2>
           <p className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">
-            Contact NEXHOLD today for a comprehensive site assessment and tailored proposal.
+            Contact NEXHOLD today for a comprehensive assessment and tailored proposal.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
              <Link href="/contact">

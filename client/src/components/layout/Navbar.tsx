@@ -67,7 +67,7 @@ export function Navbar() {
           </a>
           <Link href="/contact">
             <Button size="lg" className="rounded-none bg-primary hover:bg-primary/90 font-bold px-8">
-              Request Service <ArrowRight className="ml-2 w-4 h-4" />
+              Get a Quote <ArrowRight className="ml-2 w-4 h-4" />
             </Button>
           </Link>
         </div>
@@ -102,7 +102,7 @@ export function Navbar() {
                <Phone className="w-4 h-4" /> +233 (0)248 526 794
              </a>
              <Link href="/contact">
-               <Button className="w-full rounded-none">Request Service</Button>
+               <Button className="w-full rounded-none">Get a Quote</Button>
              </Link>
           </div>
         </div>
