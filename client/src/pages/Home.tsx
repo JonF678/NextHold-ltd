@@ -76,17 +76,8 @@ export default function Home() {
                   <div className="aspect-square bg-slate-100 overflow-hidden relative group">
                     <img src={cleaningImg} alt="Cleaning Services" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
-                  <div className="aspect-[4/5] bg-primary relative p-6 flex flex-col justify-between text-white overflow-hidden">
-                    <div className="absolute top-0 right-0 p-4 opacity-20">
-                      <Clock size={80} />
-                    </div>
-                    <div>
-                      <h3 className="text-3xl font-serif mb-2">24/7</h3>
-                      <p className="text-white/80 text-sm">Rapid Response Team</p>
-                    </div>
-                    <div className="border-t border-white/20 pt-4">
-                      <p className="text-xs text-white/70">Always available for emergencies and critical systems.</p>
-                    </div>
+                  <div className="aspect-[4/5] overflow-hidden relative group">
+                    <img src={hvacImg} alt="HVAC Maintenance" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                 </div>
               </div>
@@ -184,10 +175,63 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Landscaping & Environment Section */}
+      {/* Security Focus Section */}
       <section className="py-20 bg-slate-50 overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div {...fadeIn}>
+              <h2 className="text-3xl md:text-4xl font-serif mb-6 leading-tight">
+                Safety and Security <br/><span className="text-primary">Without Compromise</span>
+              </h2>
+              <p className="text-muted-foreground text-lg mb-8">
+                Our manned guarding and electronic security solutions provide peace of mind for residential estates and corporate facilities across Accra.
+              </p>
+              <ul className="space-y-4 mb-8">
+                {[
+                  "Professional Manned Guarding",
+                  "24/7 Access Control Monitoring",
+                  "Integrated Emergency Response",
+                  "Patrol Management Systems"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-primary" />
+                    <span className="font-medium">{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link href="/services">
+                <Button className="rounded-none px-8">View Security Solutions</Button>
+              </Link>
+            </motion.div>
+            <motion.div 
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="relative aspect-video bg-slate-200 overflow-hidden shadow-xl"
+            >
+              <img src={securityImg} alt="Security Services" className="w-full h-full object-cover" />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Landscaping & Environment Section */}
+      <section className="py-20 bg-background overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div 
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="grid grid-cols-2 gap-4 order-last lg:order-first"
+            >
+              <div className="aspect-[3/4] overflow-hidden shadow-lg">
+                <img src={landscapingImg} alt="Landscaping Team" className="w-full h-full object-cover" />
+              </div>
+              <div className="aspect-[3/4] overflow-hidden mt-8 shadow-lg">
+                <img src={wasteImg} alt="Waste Management" className="w-full h-full object-cover" />
+              </div>
+            </motion.div>
             <motion.div {...fadeIn}>
               <h2 className="text-3xl md:text-4xl font-serif mb-6 leading-tight">
                 Sustainable <br/><span className="text-primary">Groundskeeping</span>
@@ -196,11 +240,11 @@ export default function Home() {
                 Our landscaping team ensures your property's exterior is as impressive as its interior, using sustainable practices to maintain lush, professional environments.
               </p>
               <div className="grid grid-cols-2 gap-4 mb-8">
-                <div className="p-4 bg-white border border-border">
+                <div className="p-4 bg-slate-50 border border-border">
                   <h4 className="font-bold text-primary mb-1">Waste Management</h4>
                   <p className="text-sm text-muted-foreground">Eco-friendly disposal and recycling.</p>
                 </div>
-                <div className="p-4 bg-white border border-border">
+                <div className="p-4 bg-slate-50 border border-border">
                   <h4 className="font-bold text-primary mb-1">Precision Care</h4>
                   <p className="text-sm text-muted-foreground">Expert grounds maintenance.</p>
                 </div>
@@ -209,32 +253,19 @@ export default function Home() {
                 <Button className="rounded-none px-8">View All Services</Button>
               </Link>
             </motion.div>
-            <motion.div 
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="grid grid-cols-2 gap-4"
-            >
-              <div className="aspect-[3/4] overflow-hidden">
-                <img src={landscapingImg} alt="Landscaping Team" className="w-full h-full object-cover" />
-              </div>
-              <div className="aspect-[3/4] overflow-hidden mt-8">
-                <img src={wasteImg} alt="Waste Management" className="w-full h-full object-cover" />
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
 
       {/* Residential Community Focus */}
-      <section className="py-20 bg-background overflow-hidden">
+      <section className="py-20 bg-slate-50 overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div 
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="relative aspect-video bg-slate-100 overflow-hidden order-last lg:order-first"
+              className="relative aspect-video bg-slate-100 overflow-hidden shadow-xl"
             >
               <img src={communityTalkImg} alt="Community Management" className="w-full h-full object-cover" />
             </motion.div>
@@ -245,7 +276,7 @@ export default function Home() {
               <p className="text-muted-foreground text-lg mb-8">
                 We provide a safe and serene environment for families to thrive. Our residential facilities management focuses on community safety, cleanliness, and proactive care.
               </p>
-              <div className="aspect-video w-full overflow-hidden mb-8 border border-border">
+              <div className="aspect-video w-full overflow-hidden mb-8 border border-border shadow-lg">
                  <img src={communityImg} alt="Family in community" className="w-full h-full object-cover" />
               </div>
             </motion.div>
@@ -254,7 +285,7 @@ export default function Home() {
       </section>
 
       {/* How We Work / Pillars */}
-      <section className="py-20 bg-slate-50">
+      <section className="py-20 bg-background">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col lg:flex-row gap-16 items-start">
             <div className="lg:w-1/3 sticky top-24">
