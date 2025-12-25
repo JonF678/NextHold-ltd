@@ -1,7 +1,8 @@
 import { Layout } from "@/components/layout/Layout";
 import { Check } from "lucide-react";
 import teamImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_08_42_PM_1766693336065.png"; 
-import securityImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_20_09_PM_1766694021620.png";
+import energyImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_25_33_PM_1766694343880.png";
+import communityImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_31_09_PM_1766694677343.png";
 
 export default function About() {
   return (
@@ -37,13 +38,43 @@ export default function About() {
             </div>
             <div className="relative">
               <div className="aspect-[4/3] bg-slate-200 overflow-hidden">
-                <img src={securityImg} alt="Security Services" className="w-full h-full object-cover" />
+                <img src={communityImg} alt="Residential Community" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-8 -left-8 bg-white p-8 shadow-xl max-w-xs border border-border hidden md:block">
                 <p className="font-serif italic text-lg text-slate-600">
                   "Excellence is not an act, but a habit. We bring that habit to your facility every single day."
                 </p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Tech & Innovation */}
+      <section className="py-20 bg-slate-900 text-white overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="order-last lg:order-first aspect-video overflow-hidden border border-slate-700">
+              <img src={energyImg} alt="Energy Monitoring Dashboard" className="w-full h-full object-cover opacity-90" />
+            </div>
+            <div>
+              <h2 className="text-3xl md:text-4xl font-serif mb-6">Driven by Technology</h2>
+              <p className="text-slate-400 text-lg mb-8">
+                We leverage real-time monitoring and energy management dashboards to optimize your facility's performance. Our data-driven approach reduces utility costs and extends the lifespan of your MEP assets.
+              </p>
+              <ul className="space-y-4">
+                {[
+                  "Real-time Energy Monitoring",
+                  "Predictive Asset Maintenance",
+                  "Digital Service Reporting",
+                  "Utility Optimization Dashboards"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <div className="w-2 h-2 rounded-full bg-primary shrink-0" />
+                    <span className="text-slate-200">{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

@@ -7,6 +7,11 @@ import heroImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_08_42_PM_17666933360
 import cleaningImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_10_37_PM_1766693482933.png";
 import hvacImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_14_57_PM_1766693717475.png";
 import securityImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_20_09_PM_1766694021620.png";
+import landscapingImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_21_02_PM_1766694073441.png";
+import energyImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_25_33_PM_1766694343880.png";
+import wasteImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_25_29_PM_1766694343881.png";
+import communityImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_31_09_PM_1766694677343.png";
+import communityTalkImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_32_36_PM_1766694765158.png";
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
@@ -64,7 +69,7 @@ export default function Home() {
                     <img src={heroImg} alt="Our Team" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                   <div className="aspect-square bg-slate-100 overflow-hidden relative group">
-                    <img src={hvacImg} alt="HVAC Maintenance" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                    <img src={energyImg} alt="Energy Monitoring" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   </div>
                 </div>
                 <div className="space-y-4">
@@ -155,7 +160,7 @@ export default function Home() {
               { icon: Shield, title: "Security & Access", desc: "Manned guarding and electronic access control systems." },
               { icon: BarChart3, title: "Energy Management", desc: "Utility monitoring and optimization to reduce costs." },
               { icon: Leaf, title: "Landscaping", desc: "Groundskeeping and aesthetic maintenance for exteriors." },
-              { icon: Users, title: "Project Support", desc: "Renovation oversight and fit-out management." }
+              { icon: Users, title: "Waste Management", desc: "Efficient collection and eco-friendly disposal solutions." }
             ].map((service, index) => (
               <motion.div 
                 key={index}
@@ -179,48 +184,77 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Security Focus Section */}
+      {/* Landscaping & Environment Section */}
       <section className="py-20 bg-slate-50 overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div {...fadeIn}>
               <h2 className="text-3xl md:text-4xl font-serif mb-6 leading-tight">
-                Safety and Security <br/><span className="text-primary">Without Compromise</span>
+                Sustainable <br/><span className="text-primary">Groundskeeping</span>
               </h2>
               <p className="text-muted-foreground text-lg mb-8">
-                Our manned guarding and electronic security solutions provide peace of mind for residential estates and corporate facilities across Accra.
+                Our landscaping team ensures your property's exterior is as impressive as its interior, using sustainable practices to maintain lush, professional environments.
               </p>
-              <ul className="space-y-4 mb-8">
-                {[
-                  "Professional Manned Guarding",
-                  "24/7 Access Control Monitoring",
-                  "Integrated Emergency Response",
-                  "Patrol Management Systems"
-                ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3">
-                    <CheckCircle2 className="w-5 h-5 text-primary" />
-                    <span className="font-medium">{item}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="grid grid-cols-2 gap-4 mb-8">
+                <div className="p-4 bg-white border border-border">
+                  <h4 className="font-bold text-primary mb-1">Waste Management</h4>
+                  <p className="text-sm text-muted-foreground">Eco-friendly disposal and recycling.</p>
+                </div>
+                <div className="p-4 bg-white border border-border">
+                  <h4 className="font-bold text-primary mb-1">Precision Care</h4>
+                  <p className="text-sm text-muted-foreground">Expert grounds maintenance.</p>
+                </div>
+              </div>
               <Link href="/services">
-                <Button className="rounded-none px-8">View Security Solutions</Button>
+                <Button className="rounded-none px-8">View All Services</Button>
               </Link>
             </motion.div>
             <motion.div 
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="relative aspect-video bg-slate-200 overflow-hidden"
+              className="grid grid-cols-2 gap-4"
             >
-              <img src={securityImg} alt="Security Services" className="w-full h-full object-cover" />
+              <div className="aspect-[3/4] overflow-hidden">
+                <img src={landscapingImg} alt="Landscaping Team" className="w-full h-full object-cover" />
+              </div>
+              <div className="aspect-[3/4] overflow-hidden mt-8">
+                <img src={wasteImg} alt="Waste Management" className="w-full h-full object-cover" />
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Residential Community Focus */}
+      <section className="py-20 bg-background overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div 
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="relative aspect-video bg-slate-100 overflow-hidden order-last lg:order-first"
+            >
+              <img src={communityTalkImg} alt="Community Management" className="w-full h-full object-cover" />
+            </motion.div>
+            <motion.div {...fadeIn}>
+              <h2 className="text-3xl md:text-4xl font-serif mb-6 leading-tight">
+                Empowering <br/><span className="text-primary">Residential Communities</span>
+              </h2>
+              <p className="text-muted-foreground text-lg mb-8">
+                We provide a safe and serene environment for families to thrive. Our residential facilities management focuses on community safety, cleanliness, and proactive care.
+              </p>
+              <div className="aspect-video w-full overflow-hidden mb-8 border border-border">
+                 <img src={communityImg} alt="Family in community" className="w-full h-full object-cover" />
+              </div>
             </motion.div>
           </div>
         </div>
       </section>
 
       {/* How We Work / Pillars */}
-      <section className="py-20 bg-background">
+      <section className="py-20 bg-slate-50">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-col lg:flex-row gap-16 items-start">
             <div className="lg:w-1/3 sticky top-24">
