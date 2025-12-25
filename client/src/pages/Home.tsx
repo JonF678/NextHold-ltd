@@ -1,0 +1,254 @@
+import { Layout } from "@/components/layout/Layout";
+import { Button } from "@/components/ui/button";
+import { ArrowRight, CheckCircle2, Shield, Leaf, Wrench, BarChart3, Clock, Users, Phone } from "lucide-react";
+import { Link } from "wouter";
+import { motion } from "framer-motion";
+import heroImg from "@assets/generated_images/modern_commercial_building_exterior_in_accra,_ghana.png";
+import cleaningImg from "@assets/generated_images/commercial_cleaning_team_in_office_lobby.png";
+import hvacImg from "@assets/generated_images/hvac_technician_inspecting_equipment.png";
+import securityImg from "@assets/generated_images/corporate_security_guard_in_lobby.png";
+
+const fadeIn = {
+  initial: { opacity: 0, y: 20 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true },
+  transition: { duration: 0.5 }
+};
+
+export default function Home() {
+  return (
+    <Layout>
+      {/* Hero Section */}
+      <section className="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <motion.div 
+              initial={{ opacity: 0, x: -20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6 }}
+              className="space-y-8"
+            >
+              <div className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm font-semibold tracking-wide uppercase">
+                Facilities Management Ghana
+              </div>
+              <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-medium leading-[1.1] text-foreground">
+                Built Environment. <br />
+                <span className="text-primary italic">Precision Care.</span>
+              </h1>
+              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-lg">
+                Optimizing performance, safety, and sustainability for commercial and residential properties across Accra and beyond.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 pt-4">
+                <Link href="/contact">
+                  <Button size="lg" className="rounded-none h-14 px-8 text-base bg-foreground text-background hover:bg-primary hover:text-white transition-colors">
+                    Request Site Visit
+                  </Button>
+                </Link>
+                <Link href="/services">
+                  <Button variant="outline" size="lg" className="rounded-none h-14 px-8 text-base border-foreground/20 hover:bg-foreground/5">
+                    Explore Services
+                  </Button>
+                </Link>
+              </div>
+            </motion.div>
+
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="relative"
+            >
+              <div className="grid grid-cols-2 gap-4">
+                <div className="space-y-4 mt-8">
+                  <div className="aspect-[4/5] bg-slate-100 overflow-hidden relative group">
+                    <img src={heroImg} alt="Modern Building" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  </div>
+                  <div className="aspect-square bg-slate-100 overflow-hidden relative group">
+                    <img src={hvacImg} alt="Technician" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  </div>
+                </div>
+                <div className="space-y-4">
+                  <div className="aspect-square bg-slate-100 overflow-hidden relative group">
+                    <img src={cleaningImg} alt="Cleaning" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  </div>
+                  <div className="aspect-[4/5] bg-primary relative p-6 flex flex-col justify-between text-white overflow-hidden">
+                    <div className="absolute top-0 right-0 p-4 opacity-20">
+                      <Clock size={80} />
+                    </div>
+                    <div>
+                      <h3 className="text-3xl font-serif mb-2">24/7</h3>
+                      <p className="text-white/80 text-sm">Rapid Response Team</p>
+                    </div>
+                    <div className="border-t border-white/20 pt-4">
+                      <p className="text-xs text-white/70">Always available for emergencies and critical systems.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Decorative elements */}
+              <div className="absolute -z-10 -bottom-10 -right-10 w-64 h-64 border border-primary/20 rounded-full" />
+              <div className="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-gradient-to-tr from-sand via-transparent to-transparent opacity-50 blur-3xl" />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Service Coverage Strip */}
+      <div className="bg-slate-900 text-slate-300 py-12 border-y border-slate-800">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div className="flex items-center gap-4">
+              <div className="p-3 bg-slate-800 rounded-sm text-primary">
+                <Shield className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-white font-medium">Safety First</h4>
+                <p className="text-sm text-slate-500">ISO Standards</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <div className="p-3 bg-slate-800 rounded-sm text-primary">
+                <Leaf className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-white font-medium">Sustainability</h4>
+                <p className="text-sm text-slate-500">Green Practices</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <div className="p-3 bg-slate-800 rounded-sm text-primary">
+                <BarChart3 className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-white font-medium">Transparent</h4>
+                <p className="text-sm text-slate-500">Real-time Reporting</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <div className="p-3 bg-slate-800 rounded-sm text-primary">
+                <Users className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-white font-medium">Expert Team</h4>
+                <p className="text-sm text-slate-500">Vetted Professionals</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Services Overview */}
+      <section className="py-20 bg-background">
+        <div className="container mx-auto px-4 md:px-6">
+          <motion.div {...fadeIn} className="max-w-3xl mx-auto text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-serif mb-4">Integrated Management Solutions</h2>
+            <p className="text-muted-foreground text-lg">
+              We provide comprehensive facilities management services tailored to the unique needs of Ghanaian properties.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { icon: Wrench, title: "Maintenance & Repairs", desc: "Preventive and corrective MEP maintenance keeping systems running." },
+              { icon: CheckCircle2, title: "Cleaning & Janitorial", desc: "High-standard cleaning for corporate and residential spaces." },
+              { icon: Shield, title: "Security & Access", desc: "Manned guarding and electronic access control systems." },
+              { icon: BarChart3, title: "Energy Management", desc: "Utility monitoring and optimization to reduce costs." },
+              { icon: Leaf, title: "Landscaping", desc: "Groundskeeping and aesthetic maintenance for exteriors." },
+              { icon: Users, title: "Project Support", desc: "Renovation oversight and fit-out management." }
+            ].map((service, index) => (
+              <motion.div 
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="group p-8 bg-card border border-border hover:border-primary/50 transition-all hover:shadow-lg"
+              >
+                <service.icon className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
+                <h3 className="text-xl font-serif font-medium mb-3 group-hover:text-primary transition-colors">{service.title}</h3>
+                <p className="text-muted-foreground mb-6">{service.desc}</p>
+                <Link href="/services">
+                  <span className="inline-flex items-center text-sm font-semibold text-foreground group-hover:text-primary cursor-pointer">
+                    Learn more <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+                  </span>
+                </Link>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* How We Work / Pillars */}
+      <section className="py-20 bg-slate-50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="flex flex-col lg:flex-row gap-16 items-start">
+            <div className="lg:w-1/3 sticky top-24">
+              <h2 className="text-3xl md:text-5xl font-serif mb-6 leading-tight">
+                Our Approach to <br/><span className="text-primary">Excellence</span>
+              </h2>
+              <p className="text-muted-foreground text-lg mb-8">
+                We don't just fix problems; we prevent them. Our proactive methodology ensures your asset value is preserved.
+              </p>
+              <Link href="/about">
+                <Button variant="outline" className="rounded-none border-foreground text-foreground hover:bg-foreground hover:text-white">
+                  More About Us
+                </Button>
+              </Link>
+            </div>
+
+            <div className="lg:w-2/3 space-y-12">
+              {[
+                { 
+                  step: "01", 
+                  title: "Proactive Management", 
+                  desc: "We implement scheduled preventive maintenance to catch issues before they become costly repairs. Our data-driven approach predicts failures and optimizes asset lifecycles." 
+                },
+                { 
+                  step: "02", 
+                  title: "Sustainability Focus", 
+                  desc: "Every operation is analyzed for environmental impact. From eco-friendly cleaning agents to energy-efficient lighting retrofits, we help you lower your carbon footprint." 
+                },
+                { 
+                  step: "03", 
+                  title: "Partnership Model", 
+                  desc: "We act as an extension of your team, not just a vendor. We align our KPIs with your business goals, ensuring our services directly contribute to your bottom line." 
+                }
+              ].map((item, i) => (
+                <div key={i} className="flex gap-6 border-b border-border pb-12 last:border-0">
+                  <span className="text-5xl font-serif text-slate-200 font-bold">{item.step}</span>
+                  <div>
+                    <h3 className="text-2xl font-medium mb-3">{item.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 bg-foreground text-background">
+        <div className="container mx-auto px-4 md:px-6 text-center max-w-4xl">
+          <h2 className="text-3xl md:text-5xl font-serif mb-6">Ready to elevate your facility management?</h2>
+          <p className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">
+            Contact NEXHOLD today for a comprehensive site assessment and tailored proposal.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+             <Link href="/contact">
+               <Button size="lg" className="rounded-none h-14 px-10 bg-primary text-white hover:bg-primary/90 text-lg">
+                 Get in Touch
+               </Button>
+             </Link>
+             <a href="tel:+233248526794">
+                <Button variant="outline" size="lg" className="rounded-none h-14 px-10 border-slate-700 text-white hover:bg-slate-800 text-lg">
+                  <Phone className="mr-2 w-5 h-5" /> Call Now
+                </Button>
+             </a>
+          </div>
+        </div>
+      </section>
+    </Layout>
+  );
+}
