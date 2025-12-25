@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Phone, Mail, MapPin, Linkedin, Facebook, Twitter, ArrowUp } from "lucide-react";
+import logoImg from "@assets/generated_images/ChatGPT_Image_Dec_25,_2025,_07_50_55_PM_1766692265388.png";
 
 export function Footer() {
   const scrollToTop = () => {
@@ -11,16 +12,18 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="space-y-6">
-            <h2 className="font-serif text-3xl font-bold tracking-tight">
-              NEXHOLD<span className="text-teal-500">.</span>
-            </h2>
+            <Link href="/">
+              <a className="block">
+                <img src={logoImg} alt="NEXHOLD Facilities" className="h-16 w-auto brightness-0 invert" />
+              </a>
+            </Link>
             <p className="text-slate-400 leading-relaxed max-w-xs">
               Ghana’s most trusted facilities management partner. Smart, efficient, and sustainable solutions for properties that perform.
             </p>
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-6">Services</h3>
+            <h3 className="font-serif text-lg font-semibold mb-6 text-white">Services</h3>
             <ul className="space-y-4 text-slate-400">
               <li><Link href="/services"><a className="hover:text-teal-400 transition-colors">Building Maintenance</a></Link></li>
               <li><Link href="/services"><a className="hover:text-teal-400 transition-colors">Janitorial Services</a></Link></li>
@@ -31,7 +34,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-6">Company</h3>
+            <h3 className="font-serif text-lg font-semibold mb-6 text-white">Company</h3>
             <ul className="space-y-4 text-slate-400">
               <li><Link href="/about"><a className="hover:text-teal-400 transition-colors">About Us</a></Link></li>
               <li><Link href="/clients"><a className="hover:text-teal-400 transition-colors">Industries</a></Link></li>
@@ -41,7 +44,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-6">Contact</h3>
+            <h3 className="font-serif text-lg font-semibold mb-6 text-white">Contact</h3>
             <ul className="space-y-4 text-slate-400">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-teal-500 shrink-0 mt-1" />

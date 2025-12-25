@@ -3,6 +3,7 @@ import { Menu, X, Phone, ArrowRight } from "lucide-react";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import logoImg from "@assets/generated_images/ChatGPT_Image_Dec_25,_2025,_07_50_55_PM_1766692265388.png";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -34,8 +35,8 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
-          <a className="font-serif text-2xl font-bold tracking-tight text-foreground flex items-center gap-2">
-            NEXHOLD<span className="text-primary text-4xl leading-none">.</span>
+          <a className="flex items-center gap-2">
+            <img src={logoImg} alt="NEXHOLD Facilities" className="h-12 md:h-16 w-auto" />
           </a>
         </Link>
 
