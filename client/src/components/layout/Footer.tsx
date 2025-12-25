@@ -14,7 +14,7 @@ export function Footer() {
           <div className="space-y-6">
             <Link href="/">
               <a className="block">
-                <img src={logoImg} alt="NEXHOLD Facilities" className="h-16 w-auto brightness-0 invert" />
+                <img src={logoImg} alt="NEXHOLD Facilities" className="h-24 md:h-32 w-auto brightness-0 invert transition-all duration-300" />
               </a>
             </Link>
             <p className="text-slate-400 leading-relaxed max-w-xs">

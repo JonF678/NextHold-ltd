@@ -36,7 +36,7 @@ export function Navbar() {
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2">
-            <img src={logoImg} alt="NEXHOLD Facilities" className="h-12 md:h-16 w-auto" />
+            <img src={logoImg} alt="NEXHOLD Facilities" className="h-16 md:h-24 lg:h-28 w-auto transition-all duration-300" />
           </a>
         </Link>
 
