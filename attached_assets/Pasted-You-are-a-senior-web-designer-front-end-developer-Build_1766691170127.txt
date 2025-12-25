@@ -1,0 +1,107 @@
+You are a senior web designer + front-end developer. Build a modern, premium-feeling STATIC website (no CMS) for a Ghana-based facilities management company called “NEXHOLD Facilities”.
+
+Goal:
+- A modern corporate website that feels “real”, not like generic AI landing pages.
+- Clean, confident, Ghana-relevant, service-led. Not overly techy. Not gimmicky.
+
+Brand + content (use this copy exactly where relevant; you can tighten wording but keep meaning):
+Company: NEXHOLD Facilities
+Overview: Full-service facilities management company optimizing performance, safety, sustainability for commercial/residential properties. Integrated management solutions; efficient operations; comfort and experience of occupants. Technical expertise + proactive maintenance + client-focused service.
+Vision: Ghana’s most trusted and innovative facilities management partner.
+Mission: Smart, efficient, sustainable FM solutions keeping properties safe, functional, profitable.
+Core Services:
+1) Building Maintenance & Repairs (preventive + corrective MEP)
+2) Cleaning & Janitorial Services
+3) Security & Access Management
+4) Energy & Utility Management
+5) Landscaping & Groundskeeping
+6) Waste Management
+7) Project & Renovation Support
+Approach pillars: Proactive Management, Sustainability, Partnership
+Why choose us: Skilled team, 24/7 response, transparent reporting, safety & compliance, tech-driven monitoring
+Clients served: Corporate offices, residential estates, retail/mixed-use, institutions/public facilities
+Contacts:
+- Phone: +233 (0)248 526 794
+- Email: info@nexhold-facilities.com
+- Website: www.nexhold-facilities.com
+- Postal: P. O. Box CT 3090, Accra
+- Office: #7 Oshimpa Street, North-Kaneshie, Accra
+
+Pages / sections (static routes or separate HTML files):
+1) Home (index.html)
+2) Services (services.html) – detail each service with outcomes + what’s included
+3) About (about.html) – mission/vision/approach + “how we work”
+4) Industries/Clients (clients.html) – who we serve + sample engagement model
+5) Contact (contact.html) – map embed placeholder + contact form (static: mailto: or Formspree placeholder)
+
+Design direction (IMPORTANT: avoid “AI gradient hero + 3 cards + giant blob” look):
+- Use an editorial layout: strong typography, asymmetry, lots of whitespace, subtle grid.
+- Visual motif: “built environment + care + precision”. Use thin line icons + small geometric accents.
+- Add a “Service Coverage” strip that feels like an operations dashboard (but still corporate).
+- Use real-feeling photography placeholders (buildings, technicians, cleaning teams). Do NOT use futuristic robots/AI imagery.
+- Micro-interactions: subtle hover states, smooth in-page section reveals (IntersectionObserver), and animated counters for 2–3 stats.
+
+Style system:
+- Use CSS variables and a custom design token system.
+- Color palette suggestion (use tasteful, not neon):
+  --ink: #0b1220
+  --sand: #f3f1ec
+  --slate: #334155
+  --accent: #0f766e (deep teal) OR #1d4ed8 (deep blue)
+  --warning: #f59e0b (small highlights only)
+- Typography: use Google Fonts (example pairing):
+  Headings: "Fraunces" (or "DM Serif Display") for premium editorial feel
+  Body: "Manrope" (or "Inter") for clarity
+- Components: buttons, service cards, quote/testimonial block, process steps, KPI strip, FAQ accordion.
+
+Homepage layout (must look distinctive):
+- Sticky top nav with subtle blur, not a huge header.
+- Hero: split layout with large headline + short subtext + 2 CTAs:
+  CTA1: “Request a Site Visit”
+  CTA2: “Explore Services”
+- Right side: a photo collage grid (2x2) with one tile showing a “24/7 Response” badge overlay.
+- Next: “What we manage” service overview with icon chips (not generic cards).
+- “How we work” (3 pillars) with a horizontal stepper.
+- “Performance & Reporting” section with a minimalist sample report preview (static mock).
+- “Who we serve” sector tiles.
+- Strong CTA banner (Contact).
+
+Services page:
+- Each service has:
+  - 1-sentence outcome
+  - “What’s included” bullets
+  - “Best for” (property types)
+  - Optional SLA note (response times)
+- Add an anchor subnav to jump between services.
+
+Contact page:
+- Contact info block, office address, postal address, phone/email
+- Simple form: Name, Email/Phone, Property Type, Message
+- Form action: mailto:info@nexhold-facilities.com (or provide a clearly marked placeholder for Formspree)
+- Add a “Service Request” sidebar card.
+
+Technical requirements:
+- Static only. No frameworks required; use plain HTML/CSS/JS.
+- Provide file structure:
+  /index.html
+  /services.html
+  /about.html
+  /clients.html
+  /contact.html
+  /assets (images placeholders, icons svg)
+  /styles.css
+  /app.js
+- Responsive (mobile-first), accessible (good contrast, focus states), fast (optimize images, minimal JS).
+- SEO: proper title/description per page, OpenGraph tags, favicon placeholder.
+- Add a “Back to top” button that appears after scroll.
+
+Deliverables:
+- Generate all files with complete code.
+- Include a short README with:
+  - how to run in Replit
+  - where to swap images/text
+  - how to connect a real form endpoint if needed
+  - how to deploy (Replit static hosting / export to GitHub pages)
+
+Before coding:
+- Propose 2 distinct visual directions (A/B) with brief bullet differences, then implement the best one (choose the more premium editorial look).
