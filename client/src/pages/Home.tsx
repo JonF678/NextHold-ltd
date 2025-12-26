@@ -1,6 +1,6 @@
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, CheckCircle2, Shield, Leaf, Wrench, BarChart3, Clock, Users, Phone } from "lucide-react";
+import { ArrowRight, CheckCircle2, Shield, Leaf, Wrench, BarChart3, Clock, Users, Phone, UserCheck, Wallet, ClipboardCheck } from "lucide-react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import heroImg from "@assets/ChatGPT_Image_Dec_25,_2025,_08_08_42_PM_1766693336065.png";
@@ -90,8 +90,54 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Property Management Section */}
+      <section className="py-24 bg-slate-50 border-y border-border">
+        <div className="container mx-auto px-4 md:px-6">
+          <motion.div {...fadeIn} className="max-w-3xl mb-16">
+            <h2 className="text-3xl md:text-5xl font-serif mb-6 leading-tight">Property Management, <br/><span className="text-primary">handled properly.</span></h2>
+            <p className="text-muted-foreground text-lg md:text-xl leading-relaxed">
+              From finding tenants to collecting rent and coordinating maintenance, we keep your property performing — with clear reporting and fast response.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              { 
+                icon: UserCheck, 
+                title: "Tenant Sourcing & Screening", 
+                desc: "We find and vet high-quality tenants through rigorous background and reference checks, ensuring long-term stability for your asset." 
+              },
+              { 
+                icon: Wallet, 
+                title: "Rent Collection & Reporting", 
+                desc: "Automated rent collection and transparent financial reporting so you stay informed about your property's performance in real-time." 
+              },
+              { 
+                icon: ClipboardCheck, 
+                title: "Inspections & Maintenance Coordination", 
+                desc: "Regular site inspections and immediate coordination of repairs using our in-house technical teams to preserve your property's value." 
+              }
+            ].map((card, idx) => (
+              <motion.div 
+                key={idx}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: idx * 0.1 }}
+                className="bg-white p-10 border border-border shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group"
+              >
+                <div className="absolute top-0 left-0 w-1 h-0 bg-primary group-hover:h-full transition-all duration-300" />
+                <card.icon className="w-12 h-12 text-primary mb-8" />
+                <h3 className="text-2xl font-serif font-medium mb-4">{card.title}</h3>
+                <p className="text-muted-foreground leading-relaxed">{card.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Service Coverage Strip */}
-      <div className="bg-slate-900 text-slate-300 py-12 border-y border-slate-800">
+      <div className="bg-slate-900 text-slate-300 py-12 border-b border-slate-800">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="flex items-center gap-4">
