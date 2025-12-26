@@ -37,8 +37,8 @@ export default function Home() {
                 Facilities Management Ghana
               </div>
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-medium leading-[1.1] text-foreground">
-                Built Environment. <br />
-                <span className="text-primary italic">Precision Care.</span>
+                Total Asset Management. <br />
+                <span className="text-primary italic">Unrivaled Expertise.</span>
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-lg">
                 Optimizing performance, safety, and sustainability for commercial and residential properties across Accra and beyond.
